@@ -1,0 +1,26 @@
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires du projet
+arborescence.txt
+Capture d'écran*.png
+
+# Anciens résultats d'expériences non retenus
+data/results/evaluation_75_modeles.csv
+data/results/evaluation_90_modeles.csv
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Notebook de test
+notebooks/test_taille_github.ipynb
