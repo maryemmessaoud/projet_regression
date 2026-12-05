@@ -1,0 +1,31 @@
+number,value,datetime_start,datetime_complete,duration,params_add_indicator,params_estimator,params_initial_strategy,params_max_iter,params_method,params_n_neighbors,params_strategy,params_weights,user_attrs_epochs,system_attrs_tpe:relative_params:0,state
+0,0.821518910528509,2026-12-05 15:45:37.977758,2026-12-05 15:46:51.253941,0 days 00:01:13.276183,False,,,,knn,3.0,,distance,14.0,,COMPLETE
+1,0.8482652490476306,2026-12-05 15:46:51.257174,2026-12-05 15:48:05.795197,0 days 00:01:14.538023,False,,,,knn,4.0,,distance,15.0,,COMPLETE
+2,0.709230105414416,2026-12-05 15:48:05.797181,2026-12-05 15:49:19.977509,0 days 00:01:14.180328,True,,,,knn,3.0,,distance,13.0,,COMPLETE
+3,0.672747597868954,2026-12-05 15:49:19.979829,2026-12-05 15:50:35.209819,0 days 00:01:15.229990,True,,,,knn,2.0,,uniform,12.0,,COMPLETE
+4,1.0218702140710423,2026-12-05 15:50:35.211874,2026-12-05 15:51:15.148663,0 days 00:00:39.936789,False,extra_trees,mean,6.0,iterative,,,,12.0,,COMPLETE
+5,0.8041529542940906,2026-12-05 15:51:15.151018,2026-12-05 15:51:41.809680,0 days 00:00:26.658662,True,,,,simple,,most_frequent,,11.0,,COMPLETE
+6,0.672747597868954,2026-12-05 15:51:41.814470,2026-12-05 15:52:55.683741,0 days 00:01:13.869271,True,,,,knn,2.0,,uniform,12.0,,COMPLETE
+7,0.8018051533051861,2026-12-05 15:52:55.686075,2026-12-05 15:54:09.356793,0 days 00:01:13.670718,False,,,,knn,5.0,,uniform,13.0,,COMPLETE
+8,0.7687517049108686,2026-12-05 15:54:09.359076,2026-12-05 15:55:10.541648,0 days 00:01:01.182572,False,extra_trees,mean,16.0,iterative,,,,11.0,,COMPLETE
+9,1.7965986728668213,2026-12-05 15:55:10.545091,2026-12-05 15:56:37.605329,0 days 00:01:27.060238,False,knn_regressor,median,16.0,iterative,,,,,,PRUNED
+10,1.1395634145156692,2026-12-05 15:56:37.608487,2026-12-05 15:57:01.453703,0 days 00:00:23.845216,True,bayesian_ridge,median,5.0,iterative,,,,11.0,"{""add_indicator"": true, ""method"": ""iterative""}",COMPLETE
+11,0.672747597868954,2026-12-05 15:57:01.455706,2026-12-05 15:58:13.682349,0 days 00:01:12.226643,True,,,,knn,2.0,,uniform,12.0,"{""add_indicator"": true, ""method"": ""knn""}",COMPLETE
+12,0.6908742414591053,2026-12-05 15:58:13.684341,2026-12-05 15:59:22.164957,0 days 00:01:08.480616,True,,,,knn,20.0,,uniform,11.0,"{""add_indicator"": true, ""method"": ""knn""}",COMPLETE
+13,0.6994201116756398,2026-12-05 15:59:22.167562,2026-12-05 16:00:32.347552,0 days 00:01:10.179990,True,,,,knn,9.0,,uniform,11.0,"{""add_indicator"": true, ""method"": ""knn""}",COMPLETE
+14,0.6262928834369448,2026-12-05 16:00:32.349975,2026-12-05 16:00:56.104361,0 days 00:00:23.754386,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+15,0.6262928834369448,2026-12-05 16:00:56.107615,2026-12-05 16:01:19.950432,0 days 00:00:23.842817,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+16,0.6262928834369448,2026-12-05 16:01:19.952192,2026-12-05 16:01:43.133391,0 days 00:00:23.181199,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+17,0.7525108448023894,2026-12-05 16:01:43.136148,2026-12-05 16:02:07.912050,0 days 00:00:24.775902,False,,,,simple,,median,,12.0,"{""add_indicator"": false, ""method"": ""simple""}",COMPLETE
+18,0.6457092321651139,2026-12-05 16:02:07.913951,2026-12-05 16:02:30.728095,0 days 00:00:22.814144,True,,,,simple,,mean,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+19,0.6262928834369448,2026-12-05 16:02:30.729882,2026-12-05 16:02:53.158509,0 days 00:00:22.428627,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+20,0.6262928834369448,2026-12-05 16:02:53.160253,2026-12-05 16:03:17.048438,0 days 00:00:23.888185,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+21,0.6262928834369448,2026-12-05 16:03:17.051070,2026-12-05 16:03:39.224429,0 days 00:00:22.173359,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+22,0.6262928834369448,2026-12-05 16:03:39.240258,2026-12-05 16:04:00.758924,0 days 00:00:21.518666,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+23,0.7525108448023894,2026-12-05 16:04:00.761042,2026-12-05 16:04:27.033728,0 days 00:00:26.272686,False,,,,simple,,median,,12.0,"{""add_indicator"": false, ""method"": ""simple""}",COMPLETE
+24,0.6262928834369448,2026-12-05 16:04:27.037082,2026-12-05 16:04:52.258422,0 days 00:00:25.221340,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+25,1.9889308214187622,2026-12-05 16:04:52.260714,2026-12-05 16:05:19.176498,0 days 00:00:26.915784,True,bayesian_ridge,median,20.0,iterative,,,,,"{""add_indicator"": true, ""method"": ""iterative""}",PRUNED
+26,0.6457092321651139,2026-12-05 16:05:19.179595,2026-12-05 16:05:42.940880,0 days 00:00:23.761285,True,,,,simple,,mean,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+27,0.8041529542940906,2026-12-05 16:05:42.942745,2026-12-05 16:06:06.530571,0 days 00:00:23.587826,True,,,,simple,,most_frequent,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+28,0.6262928834369448,2026-12-05 16:06:06.533230,2026-12-05 16:06:30.815418,0 days 00:00:24.282188,True,,,,simple,,median,,11.0,"{""add_indicator"": true, ""method"": ""simple""}",COMPLETE
+29,0.7525108448023894,2026-12-05 16:06:30.817250,2026-12-05 16:06:55.469083,0 days 00:00:24.651833,False,,,,simple,,median,,12.0,"{""add_indicator"": false, ""method"": ""simple""}",COMPLETE

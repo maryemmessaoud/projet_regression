@@ -1,0 +1,15 @@
+{
+    "imputation": {
+        "method": "simple",
+        "add_indicator": true,
+        "strategy": "median"
+    },
+    "test_metrics": {
+        "Method": "optimis\u00e9e (Optuna)",
+        "N_train": 14448,
+        "MAE": 0.6141895131070115,
+        "MSE": 0.603750810585337,
+        "RMSE": 0.777014034998942,
+        "R2": 0.5434121966398896
+    }
+}

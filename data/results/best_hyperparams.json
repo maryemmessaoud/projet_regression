@@ -1,0 +1,23 @@
+{
+    "model": {
+        "n_layers": 4,
+        "activation": "relu",
+        "dropout": 0.1,
+        "learning_rate": 0.0006849258231256208,
+        "batch_size": 64,
+        "units_0": 256,
+        "units_1": 256,
+        "units_2": 256,
+        "units_3": 128
+    },
+    "training": {
+        "epochs_max": 100,
+        "patience": 10,
+        "seed": 42
+    },
+    "optuna": {
+        "n_trials": 50,
+        "best_trial": 43,
+        "best_val_mse": 0.2641662240441033
+    }
+}
